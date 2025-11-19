@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ARQUITETO</title>
+    <meta name="description" content="Projetos residenciais e corporativos com gestão completa do início ao fim.">
+    <meta property="og:title" content="ARQUITETO">
+    <meta property="og:description" content="Projetos residenciais e corporativos com gestão completa do início ao fim.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="/">
+    <meta property="og:image" content="https://picsum.photos/1200/630?random=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Cabeçalho">
+      <div class="container header-content">
+        <a href="#home" class="logo" aria-label="ARQUITETO Home">ARQUITETO</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+        <nav class="site-nav" aria-label="Navegação principal">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-label="Hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+          <h1>Projetos residenciais e corporativos</h1>
+          <p>com gestão completa do início ao fim</p>
+          <div class="hero-ctas">
+            <a href="#contato" class="btn primary">Solicitar orçamento</a>
+            <a href="https://wa.me/55999999999?text=Olá%20quero%20um%20orçamento" class="btn whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="about" aria-label="Sobre nós">
+        <div class="container">
+          <h2>Sobre nós</h2>
+          <p>Arquitetura residencial e comercial com soluções funcionais, estéticas e gestão completa.</p>
+          <div class="about-grid">
+            <div class="about-card">
+              <h3>Residencial</h3>
+              <p>Projetos completos do conceito à obra, priorizando conforto e identidade.</p>
+            </div>
+            <div class="about-card">
+              <h3>Comercial</h3>
+              <p>Espaços eficientes que traduzem a marca e otimizam a experiência.</p>
+            </div>
+            <div class="about-card">
+              <h3>Gestão</h3>
+              <p>Planejamento, cronograma e fornecedores sob controle, do início ao fim.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="galeria" class="gallery" aria-label="Galeria de projetos">
+        <div class="container">
+          <div class="grid">
+            <img src="https://loremflickr.com/600/800/architecture,residential?lock=1" alt="Projeto residencial 1" loading="lazy" class="grid-item" data-lightbox>
+            <img src="https://loremflickr.com/800/600/architecture,commercial?lock=2" alt="Projeto comercial 1" loading="lazy" class="grid-item" data-lightbox>
+            <img src="https://loremflickr.com/700/700/architecture,residential?lock=3" alt="Projeto residencial 2" loading="lazy" class="grid-item" data-lightbox>
+            <img src="https://loremflickr.com/600/700/architecture,office?lock=4" alt="Projeto comercial 2" loading="lazy" class="grid-item" data-lightbox>
+            <img src="https://loremflickr.com/900/600/architecture,residential?lock=5" alt="Projeto residencial 3" loading="lazy" class="grid-item" data-lightbox>
+            <img src="https://loremflickr.com/600/600/architecture,commercial?lock=6" alt="Projeto comercial 3" loading="lazy" class="grid-item" data-lightbox>
+            <img src="https://loremflickr.com/700/500/architecture,residential?lock=7" alt="Projeto residencial 4" loading="lazy" class="grid-item" data-lightbox>
+            <img src="https://loremflickr.com/500/700/architecture,interior?lock=8" alt="Projeto comercial 4" loading="lazy" class="grid-item" data-lightbox>
+            <img src="https://loremflickr.com/800/800/architecture,residential?lock=9" alt="Projeto residencial 5" loading="lazy" class="grid-item" data-lightbox>
+            <img src="https://loremflickr.com/600/900/architecture,commercial?lock=10" alt="Projeto comercial 5" loading="lazy" class="grid-item" data-lightbox>
+            <img src="https://loremflickr.com/900/900/architecture,residential?lock=11" alt="Projeto residencial 6" loading="lazy" class="grid-item" data-lightbox>
+            <img src="https://loremflickr.com/700/900/architecture,office?lock=12" alt="Projeto comercial 6" loading="lazy" class="grid-item" data-lightbox>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="faq" aria-label="Dúvidas frequentes">
+        <div class="container">
+          <h2>Dúvidas frequentes</h2>
+          <div class="faq-list" data-accordion>
+            <details>
+              <summary>Quanto tempo leva um projeto?</summary>
+              <div>O prazo varia conforme escopo e complexidade. Em média, de 4 a 12 semanas.</div>
+            </details>
+            <details>
+              <summary>Vocês executam a obra?</summary>
+              <div>Coordenamos equipes parceiras e gerimos fornecedores com cronograma e orçamento.</div>
+            </details>
+            <details>
+              <summary>Atendem residenciais e corporativos?</summary>
+              <div>Sim, atuamos nos dois segmentos com abordagens e soluções específicas.</div>
+            </details>
+            <details>
+              <summary>Como funciona o orçamento?</summary>
+              <div>Após briefing, enviamos proposta com etapas, entregáveis e investimento.</div>
+            </details>
+            <details>
+              <summary>Trabalham à distância?</summary>
+              <div>Sim, com reuniões online e visitas programadas quando necessário.</div>
+            </details>
+          </div>
+        </div>
+        <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {"@type": "Question","name": "Quanto tempo leva um projeto?","acceptedAnswer": {"@type": "Answer","text": "O prazo varia conforme escopo e complexidade. Em média, de 4 a 12 semanas."}},
+              {"@type": "Question","name": "Vocês executam a obra?","acceptedAnswer": {"@type": "Answer","text": "Coordenamos equipes parceiras e gerimos fornecedores com cronograma e orçamento."}},
+              {"@type": "Question","name": "Atendem residenciais e corporativos?","acceptedAnswer": {"@type": "Answer","text": "Sim, atuamos nos dois segmentos com abordagens e soluções específicas."}},
+              {"@type": "Question","name": "Como funciona o orçamento?","acceptedAnswer": {"@type": "Answer","text": "Após briefing, enviamos proposta com etapas, entregáveis e investimento."}},
+              {"@type": "Question","name": "Trabalham à distância?","acceptedAnswer": {"@type": "Answer","text": "Sim, com reuniões online e visitas programadas quando necessário."}}
+            ]
+          }
+        </script>
+      </section>
+
+      <section id="contato" class="contact" aria-label="Entre em contato">
+        <div class="container">
+          <h2>Entre em contato</h2>
+          <p>Solicite seu orçamento agora</p>
+        </div>
+      </section>
+    </main>
+
+    <a class="whatsapp-fab" href="https://wa.me/5511943876535" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">
+      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+        <path d="M20.52 3.48A10.17 10.17 0 0012.04 1 10.17 10.17 0 001.88 11.16 10 10 0 003 16.17L1 23l6.95-1.83a10.2 10.2 0 004.08.83 10.17 10.17 0 0010.16-10.16 10.16 10.16 0 00-1.67-6.36zM12.03 21a8.27 8.27 0 01-4.23-1.16l-.3-.18-4.12 1.09 1.1-4.01-.2-.31a8.26 8.26 0 011.26-10.35A8.26 8.26 0 1120.29 12a8.23 8.23 0 01-8.26 9z"></path>
+        <path d="M17.4 14.3c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.62.14-.18.27-.71.88-.87 1.06-.16.18-.32.2-.6.07-.27-.13-1.13-.42-2.16-1.34-.8-.71-1.35-1.58-1.51-1.84-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.62-1.49-.85-2.02-.23-.55-.46-.47-.62-.47-.16 0-.34-.02-.52-.02-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.29 0 1.34.98 2.63 1.12 2.81.14.18 1.93 2.95 4.67 4.02.65.28 1.16.45 1.56.58.65.21 1.24.18 1.71.11.52-.08 1.6-.65 1.83-1.28.23-.63.23-1.16.16-1.27-.07-.11-.25-.18-.52-.31z"></path>
+      </svg>
+    </a>
+
+    <footer class="site-footer" aria-label="Rodapé">
+      <div class="container footer-content">
+        <div class="brand">ARQUITETO<br><small>arquitetura e interiores</small></div>
+        <div class="info">
+          <div>Endereço</div>
+          <div class="social">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3H7zm5 3a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6zm6.5-3a1.5 1.5 0 110 3 1.5 1.5 0 010-3z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <small>© Esabido. Todos os direitos reservados.</small>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+  </html>
